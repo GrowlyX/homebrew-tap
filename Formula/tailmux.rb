@@ -9,6 +9,8 @@ class Tailmux < Formula
   depends_on "go" => :build
 
   def install
+    # Older Homebrew snapshots still ship Go 1.27.4. Honor the minimum in go.mod.
+    ENV["GOTOOLCHAIN"] = "auto"
     ldflags = %W[
       -s -w
       -X main.version=#{version}
