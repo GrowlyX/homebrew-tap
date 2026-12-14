@@ -1,16 +1,14 @@
 class Tailmux < Formula
   desc "Be on many Tailscale tailnets at once"
   homepage "https://github.com/GrowlyX/tailmux"
-  url "https://github.com/GrowlyX/tailmux/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "9aa79d88fe4c49367f80935e3f25a6b278b446ec3460516f1173b95ce66f1b3c"
+  url "https://github.com/GrowlyX/tailmux/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "633018a849f862809bf95616b30efccaebbe2b8369003e488eb5d9c569d65d71"
   license "BSD-3-Clause"
   head "https://github.com/GrowlyX/tailmux.git", branch: "main"
 
   depends_on "go" => :build
 
   def install
-    # Older Homebrew snapshots still ship Go 1.27.4. Honor the minimum in go.mod.
-    ENV["GOTOOLCHAIN"] = "auto"
     ldflags = %W[
       -s -w
       -X main.version=#{version}
