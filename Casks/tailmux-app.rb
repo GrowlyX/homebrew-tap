@@ -1,6 +1,6 @@
 cask "tailmux-app" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "2.3.0"
+  sha256 "75e401c71fa2d533abbef18d0964fca21462c0656b26148fe1a841e43ee7369a"
 
   url "https://github.com/GrowlyX/tailmux/releases/download/v#{version}/tailmux_#{version}_universal.dmg"
   name "tailmux"
