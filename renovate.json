@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "enabledManagers": ["custom.regex"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "The tailmux app: version and DMG checksum",
+      "managerFilePatterns": ["/^Casks/tailmux-app\\.rb$/"],
+      "matchStrings": ["version \"(?<version>[^\"]+)\"\\s+sha256 \"(?<currentDigest>[a-f0-9]{64})\""],
+      "currentValueTemplate": "v{{{version}}}",
+      "depNameTemplate": "GrowlyX/tailmux",
+      "datasourceTemplate": "github-release-attachments",
+      "autoReplaceStringTemplate": "version \"{{{replace '^v' '' newValue}}}\"\n  sha256 \"{{{newDigest}}}\""
+    }
+  ]
+}
