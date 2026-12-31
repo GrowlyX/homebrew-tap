@@ -1,8 +1,8 @@
 class Tailmux < Formula
   desc "Be on many Tailscale tailnets at once"
   homepage "https://github.com/GrowlyX/tailmux"
-  url "https://github.com/GrowlyX/tailmux/archive/refs/tags/v2.3.0.tar.gz"
-  sha256 "647dd5da33dafc6c39c8313eaae07a4fec34a007f15582793316431ec627c890"
+  url "https://github.com/GrowlyX/tailmux/archive/refs/tags/v2.3.1.tar.gz"
+  sha256 "9db86e700a66e7645fddac951ec6ea1ae18ae889d0d6002d3d4e7623d18b3da7"
   license "BSD-3-Clause"
   head "https://github.com/GrowlyX/tailmux.git", branch: "main"
 
